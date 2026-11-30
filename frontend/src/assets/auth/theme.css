@@ -1,0 +1,26 @@
+:root {
+  --bg-page: #0b1512;
+  --bg-aside: #143329;
+  --bg-panel: #111a17;
+  --text: #edeae2;
+  --input-bg: #0b1512;
+  --input-border: #3a4c46;
+  --input-text: #edeae2;
+  --input-placeholder: #6f807a;
+  --input-focus-border: #e2b04a;
+  --btn-bg: #e2b04a;
+  --btn-text: #141008;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  margin: 0;
+  background: var(--bg-page);
+  color: var(--text);
+}
