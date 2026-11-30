@@ -4,6 +4,7 @@ import PasswordVisibilityButton from '@/components/auth/PasswordVisibilityButton
 
 const emit = defineEmits<{
   'go-register': []
+  'go-forgot-password': []
 }>()
 
 const showPassword = ref(false)
@@ -28,7 +29,9 @@ function onSubmit(event: Event) {
     <div class="form__field">
       <div class="form__label-row">
         <label for="pass">Hasło</label>
-        <a href="#" class="form__link" @click.prevent>Nie pamiętasz hasła?</a>
+        <button type="button" class="form__link form__link--btn" @click="emit('go-forgot-password')">
+          Nie pamiętasz hasła?
+        </button>
       </div>
       <div class="form__pw-wrap">
         <input
