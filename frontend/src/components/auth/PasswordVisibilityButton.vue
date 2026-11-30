@@ -17,7 +17,7 @@ const icon = computed(() => (props.visible ? notVisibleIcon : visibleIcon))
 <template>
   <button
     type="button"
-    class="form__pw-toggle"
+    class="form_pw-toggle"
     :aria-label="visible ? 'Ukryj hasło' : 'Pokaż hasło'"
     :aria-pressed="visible"
     @click="$emit('toggle')"

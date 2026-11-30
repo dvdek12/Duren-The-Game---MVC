@@ -7,7 +7,7 @@
   background: var(--bg-page);
 }
 
-.auth__main {
+.auth_main {
   flex: 1 1 480px;
   min-width: 0;
   min-height: 0;
@@ -17,6 +17,13 @@
   padding: 24px;
   overflow-y: auto;
   background: var(--bg-panel);
+}
+
+.auth_main-top {
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 32px;
+  padding-bottom: 40px;
 }
 
 .aside {
@@ -30,12 +37,31 @@
   background: radial-gradient(ellipse 80% 70% at 40% 45%, #1c4a3c 0%, #143329 50%, #0b1512 100%);
 }
 
-.aside__brand {
+.aside_back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.35);
+  color: var(--text);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.aside_back:hover {
+  color: var(--link-hover);
+}
+
+.aside_brand {
   font-size: 28px;
   font-weight: 800;
 }
 
-.aside__visual {
+.aside_visual {
   flex: 1;
   display: flex;
   align-items: center;
@@ -45,14 +71,14 @@
   overflow: visible;
 }
 
-.aside__cards {
+.aside_cards {
   position: relative;
   width: 100%;
   max-width: 400px;
   height: 240px;
 }
 
-.aside__card {
+.aside_card {
   position: absolute;
   display: block;
   max-width: none;
@@ -61,7 +87,7 @@
   user-select: none;
 }
 
-.aside__card--ace {
+.aside_card-ace {
   width: 150px;
   left: 50%;
   top: 22px;
@@ -70,7 +96,7 @@
   z-index: 0;
 }
 
-.aside__card--king {
+.aside_card-king {
   width: 150px;
   left: 50%;
   top: 10px;
@@ -78,7 +104,7 @@
   z-index: 2;
 }
 
-.aside__card--queen {
+.aside_card-queen {
   width: 150px;
   left: 50%;
   top: 22px;
@@ -87,14 +113,14 @@
   z-index: 1;
 }
 
-.aside__hero {
+.aside_hero {
   display: flex;
   flex-direction: column;
   gap: 14px;
   max-width: 460px;
 }
 
-.aside__title {
+.aside_title {
   margin: 0;
   font-size: clamp(28px, 4vw, 44px);
   font-weight: 800;
@@ -102,7 +128,7 @@
   letter-spacing: -0.03em;
 }
 
-.aside__lead {
+.aside_lead {
   margin: 0;
   font-size: 16px;
   line-height: 1.5;
@@ -119,7 +145,7 @@
     padding: 24px;
   }
 
-  .auth__main {
+  .auth_main {
     flex: 1 1 auto;
     padding: 16px 24px 24px;
   }
