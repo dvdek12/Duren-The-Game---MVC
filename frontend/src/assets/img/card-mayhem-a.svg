@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="210" viewBox="0 0 150 210">
+  <defs>
+      <linearGradient id="mayhem-bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#2a120c"/>
+        <stop offset="1" stop-color="#0d0605"/>
+      </linearGradient>
+      <linearGradient id="mayhem-fire" x1="0" y1="1" x2="0" y2="0">
+        <stop offset="0" stop-color="#e8401c"/>
+        <stop offset="0.6" stop-color="#ff8a2a"/>
+        <stop offset="1" stop-color="#ffd08a"/>
+      </linearGradient>
+      <filter id="mayhem-glow" x="-50%" y="-50%" width="200%" height="200%">
+        <feDropShadow dx="0" dy="0" stdDeviation="5" flood-color="#ff5a1a" flood-opacity="0.7"/>
+      </filter>
+    </defs>
+  <rect x="1" y="1" width="148" height="208" rx="10" fill="url(#mayhem-bg)" stroke="#ff6a1a" stroke-width="2"/>
+  <rect x="7" y="7" width="136" height="196" rx="7" fill="none" stroke="#e8401c" stroke-width="1" opacity="0.5"/>
+  
+    <g>
+    <text x="16" y="31" fill="#ffb347" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">A</text>
+    <g transform="translate(9 36) scale(0.14)" fill="#ffb347"><path d="M50 4 C50 4 8 38 8 62 C8 78 22 87 37 81 C41 79 45 75 47 71 C46 82 41 90 32 96 L68 96 C59 90 54 82 53 71 C55 75 59 79 63 81 C78 87 92 78 92 62 C92 38 50 4 50 4 Z"/></g></g><g transform="rotate(180 75 105)">
+    <text x="16" y="31" fill="#ffb347" font-size="24" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">A</text>
+    <g transform="translate(9 36) scale(0.14)" fill="#ffb347"><path d="M50 4 C50 4 8 38 8 62 C8 78 22 87 37 81 C41 79 45 75 47 71 C46 82 41 90 32 96 L68 96 C59 90 54 82 53 71 C55 75 59 79 63 81 C78 87 92 78 92 62 C92 38 50 4 50 4 Z"/></g></g>
+    <g filter="url(#mayhem-glow)"><g transform="translate(39 69) scale(0.72)" fill="url(#mayhem-fire)"><path d="M50 4 C50 4 8 38 8 62 C8 78 22 87 37 81 C41 79 45 75 47 71 C46 82 41 90 32 96 L68 96 C59 90 54 82 53 71 C55 75 59 79 63 81 C78 87 92 78 92 62 C92 38 50 4 50 4 Z"/></g></g>
+</svg>

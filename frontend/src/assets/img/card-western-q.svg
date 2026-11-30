@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="210" viewBox="0 0 150 210">
+  
+  <rect x="1" y="1" width="148" height="208" rx="10" fill="#f3e3c3" stroke="#6b3e1e" stroke-width="2"/>
+  <rect x="8" y="8" width="134" height="194" rx="7" fill="none" stroke="#a67c52" stroke-width="1" stroke-dasharray="5 4"/>
+  
+    <g>
+    <text x="16" y="31" fill="#9c2a1e" font-size="24" font-weight="700" font-family="Georgia, serif" text-anchor="middle">Q</text>
+    <g transform="translate(9 36) scale(0.14)" fill="#9c2a1e"><path d="M50 3 L88 50 L50 97 L12 50 Z"/></g></g><g transform="rotate(180 75 105)">
+    <text x="16" y="31" fill="#9c2a1e" font-size="24" font-weight="700" font-family="Georgia, serif" text-anchor="middle">Q</text>
+    <g transform="translate(9 36) scale(0.14)" fill="#9c2a1e"><path d="M50 3 L88 50 L50 97 L12 50 Z"/></g></g>
+    <text x="75" y="118" fill="#7a2a16" font-size="78" font-weight="700" font-family="Georgia, serif" text-anchor="middle" dominant-baseline="middle">Q</text>
+</svg>
