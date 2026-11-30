@@ -10,6 +10,8 @@
   --input-focus-border: #e2b04a;
   --btn-bg: #e2b04a;
   --btn-text: #141008;
+  --link: var(--btn-bg);
+  --link-hover: #f3cc78;
 }
 
 html,

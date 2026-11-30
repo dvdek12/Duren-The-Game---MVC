@@ -92,8 +92,13 @@
 }
 
 .form__link {
-  color: inherit;
+  color: var(--link);
   font-size: 13px;
+  text-decoration: none;
+}
+
+.form__link:hover {
+  color: var(--link-hover);
 }
 
 .form__link--btn {
@@ -102,8 +107,13 @@
   padding: 0;
   font: inherit;
   font-weight: 700;
+  color: var(--link);
   text-decoration: underline;
   cursor: pointer;
+}
+
+.form__link--btn:hover {
+  color: var(--link-hover);
 }
 
 .form__hint {
