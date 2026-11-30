@@ -13,11 +13,11 @@
   color: var(--text);
 }
 
-.home__top {
+.home_top {
   flex: 0 0 auto;
 }
 
-.home__login {
+.home_login {
   width: auto;
   min-height: 44px;
   padding: 0 20px;
@@ -28,7 +28,7 @@
   justify-content: center;
 }
 
-.home__main {
+.home_main {
   flex: 1 1 auto;
   display: flex;
   align-items: center;
@@ -36,7 +36,7 @@
   min-height: 0;
 }
 
-.home__modes {
+.home_modes {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -60,7 +60,7 @@
   font: inherit;
 }
 
-.mode-card__art {
+.mode-card_art {
   width: clamp(130px, 22vw, 170px);
   height: auto;
   display: block;
@@ -68,50 +68,58 @@
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
 }
 
-.mode-card--mayhem .mode-card__art {
+.mode-card-mayhem .mode-card_art {
   box-shadow:
     0 0 16px 6px rgba(255, 106, 26, 0.55),
     0 12px 28px rgba(0, 0, 0, 0.45);
 }
 
-.mode-card--mayhem {
+.mode-card-mayhem {
   transform: rotate(-7deg);
 }
 
-.mode-card--standard {
+.mode-card-standard {
   transform: scale(1.06);
   z-index: 1;
 }
 
-.mode-card--bullet {
+.mode-card-bullet {
   transform: rotate(7deg);
 }
 
-.mode-card__title {
+.mode-card_title {
   font-size: 18px;
   font-weight: 700;
   letter-spacing: 0.02em;
 }
 
-.mode-card__title--mayhem {
+.mode-card_title-mayhem {
   color: #ffb347;
 }
 
-.mode-card__title--bullet {
+.mode-card_title-bullet {
   font-family: Georgia, serif;
   color: #e8d2a2;
 }
 
-.home__bottom {
+.home_bottom {
   flex: 0 0 auto;
   display: flex;
   justify-content: center;
   padding-bottom: 8px;
 }
 
-.home__create {
+.home_create {
   width: auto;
-  min-width: min(100%, 320px);
+  min-width: min(100%, 280px);
   max-width: 420px;
+  min-height: 56px;
+  padding: 0 28px;
   font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
 }

@@ -6,26 +6,26 @@
   gap: 20px;
 }
 
-.form--register {
+.form-register {
   max-width: 440px;
   gap: 18px;
 }
 
-.form__header h1 {
+.form_header h1 {
   margin: 0 0 6px;
   font-size: 32px;
 }
 
-.form--register .form__header h1 {
+.form-register .form_header h1 {
   margin: 0;
 }
 
-.form__header p {
+.form_header p {
   margin: 0;
   opacity: 0.85;
 }
 
-.form__field {
+.form_field {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -33,7 +33,7 @@
   font-weight: 600;
 }
 
-.form__label-row {
+.form_label-row {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -41,15 +41,15 @@
   font-size: 14px;
 }
 
-.form__pw-wrap {
+.form_pw-wrap {
   position: relative;
 }
 
-.field-input--pw-toggle {
+.field-input-pw-toggle {
   padding-right: 52px;
 }
 
-.form__pw-toggle {
+.form_pw-toggle {
   position: absolute;
   top: 50%;
   right: 4px;
@@ -68,13 +68,13 @@
   opacity: 0.85;
 }
 
-.form__pw-toggle svg {
+.form_pw-toggle svg {
   width: 20px;
   height: 20px;
   display: block;
 }
 
-.form__outline {
+.form_outline {
   min-height: 52px;
   border-radius: 14px;
   border: 1px solid var(--input-border);
@@ -85,23 +85,23 @@
   cursor: pointer;
 }
 
-.form__switch {
+.form_switch {
   margin: 0;
   text-align: center;
   font-weight: 400;
 }
 
-.form__link {
+.form_link {
   color: var(--link);
   font-size: 13px;
   text-decoration: none;
 }
 
-.form__link:hover {
+.form_link:hover {
   color: var(--link-hover);
 }
 
-.form__link--btn {
+.form_link-btn {
   border: none;
   background: none;
   padding: 0;
@@ -110,14 +110,30 @@
   color: var(--link);
   text-decoration: underline;
   cursor: pointer;
+  display: inline;
 }
 
-.form__link--btn:hover {
+.form_link-btn:hover {
   color: var(--link-hover);
 }
 
-.form__hint {
+.form_hint {
   font-size: 13px;
   font-weight: 400;
   opacity: 0.75;
+}
+
+.form_check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.form_check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--btn-bg);
 }

@@ -16,27 +16,27 @@ function onSubmit(event: Event) {
 
 <template>
   <form class="form" aria-labelledby="login-h" @submit="onSubmit">
-    <header class="form__header">
+    <header class="form_header">
       <h1 id="login-h">Witaj ponownie</h1>
       <p>Zaloguj się, żeby wrócić do gry.</p>
     </header>
 
-    <label class="form__field">
+    <label class="form_field">
       <span>E-mail lub nick</span>
       <input class="field-input" name="login" />
     </label>
 
-    <div class="form__field">
-      <div class="form__label-row">
+    <div class="form_field">
+      <div class="form_label-row">
         <label for="pass">Hasło</label>
-        <button type="button" class="form__link form__link--btn" @click="emit('go-forgot-password')">
+        <button type="button" class="form_link form_link-btn" @click="emit('go-forgot-password')">
           Nie pamiętasz hasła?
         </button>
       </div>
-      <div class="form__pw-wrap">
+      <div class="form_pw-wrap">
         <input
           id="pass"
-          class="field-input field-input--pw-toggle"
+          class="field-input field-input-pw-toggle"
           name="password"
           :type="showPassword ? 'text' : 'password'"
         />
@@ -46,11 +46,11 @@ function onSubmit(event: Event) {
 
     <button type="submit" class="btn-primary">Zaloguj się</button>
 
-    <button type="button" class="form__outline">Graj jako gość</button>
+    <button type="button" class="form_outline">Graj jako gość</button>
 
-    <p class="form__switch">
+    <p class="form_switch">
       Nie masz konta?
-      <button type="button" class="form__link form__link--btn" @click="emit('go-register')">
+      <button type="button" class="form_link form_link-btn" @click="emit('go-register')">
         Zarejestruj się
       </button>
     </p>

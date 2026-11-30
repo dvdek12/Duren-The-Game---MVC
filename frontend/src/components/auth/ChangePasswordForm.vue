@@ -14,27 +14,27 @@ function onSubmit(event: Event) {
 </script>
 
 <template>
-  <form class="form form--register" aria-labelledby="change-pw-h" @submit="onSubmit">
-    <header class="form__header">
+  <form class="form form-register" aria-labelledby="change-pw-h" @submit="onSubmit">
+    <header class="form_header">
       <h1 id="change-pw-h">Zmiana hasła</h1>
       <p>Ustaw nowe hasło do konta.</p>
     </header>
 
-    <div class="form__field">
+    <div class="form_field">
       <label for="new-pw">Nowe hasło</label>
-      <div class="form__pw-wrap">
+      <div class="form_pw-wrap">
         <input
           id="new-pw"
-          class="field-input field-input--pw-toggle"
+          class="field-input field-input-pw-toggle"
           name="newPassword"
           :type="showPassword ? 'text' : 'password'"
           autocomplete="new-password"
         />
       </div>
-      <span class="form__hint">Min. 8 znaków</span>
+      <span class="form_hint">Min. 8 znaków</span>
     </div>
 
-    <label class="form__field">
+    <label class="form_field">
       <span>Powtórz nowe hasło</span>
       <input
         class="field-input"
@@ -46,8 +46,8 @@ function onSubmit(event: Event) {
 
     <button type="submit" class="btn-primary" disabled>Zmień hasło</button>
 
-    <p class="form__switch">
-      <button type="button" class="form__link form__link--btn" @click="emit('go-login')">
+    <p class="form_switch">
+      <button type="button" class="form_link form_link-btn" @click="emit('go-login')">
         Wróć do logowania
       </button>
     </p>

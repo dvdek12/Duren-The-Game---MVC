@@ -14,7 +14,7 @@ const mode = ref<AuthMode>('login')
 <template>
   <div class="auth">
     <AuthAside />
-    <main class="auth__main">
+    <main class="auth_main">
       <LoginForm
         v-if="mode === 'login'"
         @go-register="mode = 'register'"

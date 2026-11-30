@@ -4,16 +4,16 @@ import HomeModeCards from '@/components/home/HomeModeCards.vue'
 
 <template>
   <div class="home">
-    <header class="home__top">
-      <RouterLink to="/login" class="btn-primary home__login">Zaloguj</RouterLink>
+    <header class="home_top">
+      <RouterLink to="/login" class="btn-primary home_login">Zaloguj</RouterLink>
     </header>
 
-    <main class="home__main">
+    <main class="home_main">
       <HomeModeCards />
     </main>
 
-    <footer class="home__bottom">
-      <RouterLink to="/tableCreate" class="btn-primary home__login">Stwórz stół</RouterLink>
+    <footer class="home_bottom">
+      <RouterLink to="/table-create" class="btn-primary home_create">Stwórz stół</RouterLink>
     </footer>
   </div>
 </template>
